@@ -49,6 +49,14 @@ When targeting another player in a command, these are the usable player color na
 * `setunitname <name>` Sets the names of the units you have currently selected.
 * `say` or `;` Sends a message to the IC chat with the names of the units you have currently selected.
 
+## Region Commands
+
+* `region` Creates a new region under your spawner.
+* `save <filename>` Saves the units, terrain and height deformations inside the selected region to a file, so that you can later load it in another game.
+* `fog <start> <end> <r> <g> <b>` Changes the fog settings of the selected region.
+* `lighting <lighting value>` Changes the lighting settings of the selected region.
+* `weather <weather value>` Changes the weather settings of the selected region. Only one weather setting is allowed per region.
+
 ## Unit Commands
 
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
