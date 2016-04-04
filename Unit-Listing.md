@@ -7,6 +7,8 @@ For usage with the `spawn` command. Examples:
 
 ## Units
 
+### Neutral Units
+
 * `nvk2` -- Child
 * `nvlk` -- Child
 * `nvl2` -- Villager
@@ -354,6 +356,9 @@ For usage with the `spawn` command. Examples:
 * `nfel` -- Fel Stalker
 * `ninf` -- Infernal
 * `ncmw` -- Corrupted Moon Well
+
+### Human Units
+
 * `hdhw` -- Dragonhawk Rider
 * `hgyr` -- Flying Machine
 * `hfoo` -- Footman
@@ -377,6 +382,9 @@ For usage with the `spawn` command. Examples:
 * `Hblm` -- Blood Mage
 * `Hmkg` -- Mountain King
 * `Hpal` -- Paladin
+
+### Human Buildings
+
 * `halt` -- Altar of Kings
 * `hars` -- Arcane Sanctum
 * `hatw` -- Arcane Tower
@@ -393,6 +401,9 @@ For usage with the `spawn` command. Examples:
 * `hwtw` -- Scout Tower
 * `htow` -- Town Hall
 * `harm` -- Workshop
+
+### Human Campaign Units
+
 * `nhea` -- Archer
 * `nbee` -- Blood Elf Engineer
 * `nbel` -- Blood Elf Lieutenant
@@ -432,6 +443,9 @@ For usage with the `spawn` command. Examples:
 * `Hpb2` -- Paladin
 * `Huth` -- Paladin
 * `Hvwd` -- Ranger
+
+### Human Campaign Buildings
+
 * `nbt2` -- Advanced Boulder Tower
 * `ndt2` -- Advanced Cold Tower
 * `ntx2` -- Advanced Death Tower
@@ -462,6 +476,9 @@ For usage with the `spawn` command. Examples:
 * `nitb` -- Icy Treasure Box
 * `nmgv` -- Magic Vault
 * `negm` -- Sky-Fury Tower
+
+### Naga Units
+
 * `nwgs` -- Couatl
 * `nhyc` -- Dragon Turtle
 * `nmyr` -- Naga Myrmidon
@@ -473,12 +490,18 @@ For usage with the `spawn` command. Examples:
 * `nsbs` -- Submerged Snap Dragon
 * `nnsu` -- Summoner
 * `Hvsh` -- Naga Sea Witch
+
+### Naga Buildings
+
 * `nnad` -- Altar of the Depths
 * `nnfm` -- Coral Bed
 * `nnsa` -- Shrine of Azshara
 * `nnsg` -- Spawning Grounds
 * `nntt` -- Temple of Tides
 * `nntg` -- Tidal Guardian
+
+### Night Elf Units
+
 * `earc` -- Archer
 * `espv` -- Avatar of Vengeance
 * `echm` -- Chimaera
@@ -504,6 +527,9 @@ For usage with the `spawn` command. Examples:
 * `Ekee` -- Keeper of the Grove
 * `Emoo` -- Priestess of the Moon
 * `Ewar` -- Warden
+
+### Night Elf Buildings
+
 * `eate` -- Altar of Elders
 * `etrp` -- Ancient Protector
 * `eaoe` -- Ancient of Lore
@@ -516,6 +542,9 @@ For usage with the `spawn` command. Examples:
 * `etoa` -- Tree of Ages
 * `etoe` -- Tree of Eternity
 * `etol` -- Tree of Life
+
+### Night Elf Campaign Units
+
 * `ensh` -- Naisha
 * `ebsh` -- Night Elf Battleship
 * `edes` -- Night Elf Frigate
@@ -538,6 +567,9 @@ For usage with the `spawn` command. Examples:
 * `Emns` -- Keeper of the Grove
 * `Etyr` -- Priestess of the Moon
 * `Ewrd` -- Warden
+
+### Night Elf Campaign Buildings
+
 * `nbwd` -- Barrow Den
 * `ncap` -- Corrupted Ancient Protector
 * `ncaw` -- Corrupted Ancient of War
@@ -556,6 +588,9 @@ For usage with the `spawn` command. Examples:
 * `nvr2` -- Night Elf Fishing Village
 * `nfv1` -- Night Elf Fishing Village
 * `eshy` -- Night Elf Shipyard
+
+### Orc Units
+
 * `ocat` -- Demolisher
 * `osw2` -- Dire Wolf
 * `ogru` -- Grunt
@@ -585,6 +620,9 @@ For usage with the `spawn` command. Examples:
 * `Ofar` -- Far Seer
 * `Oshd` -- Shadow Hunter
 * `Otch` -- Tauren Chieftain
+
+### Orc Buildings
+
 * `oalt` -- Altar of Storms
 * `obar` -- Barracks
 * `obea` -- Beastiary
@@ -597,6 +635,9 @@ For usage with the `spawn` command. Examples:
 * `ovln` -- Voodoo Lounge
 * `ofor` -- War Mill
 * `owtw` -- Watch Tower
+
+### Orc Campaign Units
+
 * `negz` -- Engineer Gazlowe
 * `nchg` -- Fel Orc Grunt
 * `nckb` -- Fel Orc Kodo Beast
@@ -629,15 +670,24 @@ For usage with the `spawn` command. Examples:
 * `Ocb2` -- Tauren Chieftain
 * `Otcc` -- Tauren Chieftain
 * `Ogld` -- Warlock
+
+### Orc Campaign Buildings
+
 * `ndfl` -- Defiled Fountain of Life
 * `ndrb` -- Dragon Roost
 * `ocbw` -- Fel Orc Burrow
 * `nbfl` -- Fountain of Blood
 * `oshy` -- Orc Shipyard
 * `npgf` -- Pig Farm
+
+### Neutral Campaign Buildings
+
 * `npgr` -- Power Generator
 * `nwc1` -- Wyvern Cage
 * `nwc2` -- Wyvern Cage
+
+### Neutral Units
+
 * `nqb4` -- Berserk Quilbeast
 * `ncg3` -- Clockwerk Goblin
 * `ncg1` -- Clockwerk Goblin
@@ -664,6 +714,9 @@ For usage with the `spawn` command. Examples:
 * `nwe3` -- Spirit Hawk
 * `nwe2` -- Thunder Hawk
 * `ntor` -- Tornado
+
+### Neutral Buildings
+
 * `ndrk` -- Black Dragon Roost
 * `ndru` -- Blue Dragon Roost
 * `ndrz` -- Bronze Dragon Roost
@@ -716,12 +769,18 @@ For usage with the `spawn` command. Examples:
 * `ntn2` -- Tent
 * `nten` -- Tent
 * `nwgt` -- Way Gate
+
+### Neutral Campaign Units
+
 * `zhyd` -- Hydralisk
 * `zmar` -- Marine
 * `zjug` -- Orc Juggernaught
 * `nbsp` -- Ship
 * `zcso` -- Space Fel Orc
 * `zzrg` -- Zergling
+
+### Neutral Campaign Buildings
+
 * `ncp2` -- Circle of Power
 * `ncop` -- Circle of Power
 * `ncp3` -- Circle of Power
@@ -749,6 +808,9 @@ For usage with the `spawn` command. Examples:
 * `nbsw` -- Resurrection Stone
 * `nbse` -- Resurrection Stone
 * `nzin` -- Zone Indicator
+
+### Undead Units
+
 * `uabo` -- Abomination
 * `uaco` -- Acolyte
 * `uban` -- Banshee
@@ -776,6 +838,9 @@ For usage with the `spawn` command. Examples:
 * `Udea` -- Death Knight
 * `Udre` -- Dreadlord
 * `Ulic` -- Lich
+
+### Undead Buildings
+
 * `uaod` -- Altar of Darkness
 * `unp2` -- Black Citadel
 * `ubon` -- Boneyard
@@ -792,6 +857,9 @@ For usage with the `spawn` command. Examples:
 * `utom` -- Tomb of Relics
 * `uzig` -- Ziggurat
 * `uabc` -- Abomination
+
+### Undead Campaign Units
+
 * `nzlc` -- Lich King
 * `ubdd` -- Sapphiron
 * `ubdr` -- Sapphiron
@@ -818,6 +886,9 @@ For usage with the `spawn` command. Examples:
 * `Nkjx` -- Warlock
 * `Uwar` -- Warlock
 * `Nklj` -- Warlock
+
+### Undead Campaign Buildings
+
 * `nbsm` -- Book of Summoning Pedestal
 * `ndmg` -- Demon Gate
 * `nfrm` -- Frostmourne Pedestal
