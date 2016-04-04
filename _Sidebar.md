@@ -1,31 +1,31 @@
 ### Listings
-* [Command Listing](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Listing)
-* [Tile Listing](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Tile-Listing)
-* [[Unit Listing|https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing]]
-    * [Neutral Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Neutral Units)
-    * [Neutral Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Neutral Buildings)
-    * [Neutral Campaign Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Neutral Campaign Units)
-    * [Neutral Campaign Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Neutral Campaign Buildings)
-    * [Human Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Human Units)
-    * [Human Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Human Buildings)
-    * [Human Campaign Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Human Campaign Units)
-    * [Human Campaign Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Human Campaign Buildings)
-    * [Night Elf Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Night Elf Units)
-    * [Night Elf Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Night Elf Buildings)
-    * [Night Elf Campaign Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Night Elf Campaign Units)
-    * [Night Elf Campaign Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Night Elf Campaign Buildings)
-    * [Orc Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Orc Units)
-    * [Orc Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Orc Buildings)
-    * [Orc Campaign Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Orc Campaign Units)
-    * [Orc Campaign Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Orc Campaign Buildings)
-    * [Undead Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Undead Units)
-    * [Undead Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Undead Buildings)
-    * [Undead Campaign Units](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Undead Campaign Units)
-    * [Undead Campaign Buildings](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Unit-Listing#Undead Campaign Buildings)
+* [[Command Listing|Command Listing]]
+* [[Tile Listing|Tile Listing]]
+* [[Unit Listing|Unit Listing]]
+    * [[Neutral Units|Unit Listing#neutral-units]]
+    * [[Neutral Buildings|Unit Listing#neutral-buildings]]
+    * [[Neutral Campaign Units|Unit Listing#neutral-campaign-units]]
+    * [[Neutral Campaign Buildings|Unit Listing#neutral-campaign-buildings]]
+    * [[Human Units|Unit Listing#human-units]]
+    * [[Human Buildings|Unit Listing#human-buildings]]
+    * [[Human Campaign Units|Unit Listing#human-campaign-units]]
+    * [[Human Campaign Buildings|Unit Listing#human-campaign-buildings]]
+    * [[Night Elf Units|Unit Listing#night-elf-units]]
+    * [[Night Elf Buildings|Unit Listing#night-elf-buildings]]
+    * [[Night Elf Campaign Units|Unit Listing#night-elf-campaign-units]]
+    * [[Night Elf Campaign Buildings|Unit Listing#night-elf-campaign-buildings]]
+    * [[Orc Units|Unit Listing#orc-units]]
+    * [[Orc Buildings|Unit Listing#orc-buildings]]
+    * [[Orc Campaign Units|Unit Listing#orc-campaign-units]]
+    * [[Orc Campaign Buildings|Unit Listing#orc-campaign-buildings]]
+    * [[Undead Units|Unit Listing#undead-units]]
+    * [[Undead Buildings|Unit Listing#undead-buildings]]
+    * [[Undead Campaign Units|Unit Listing#undead-campaign-units]]
+    * [[Undead Campaign Buildings|Unit Listing#undead-campaign-buildings]]
 
 ### Features
-* [Command Handling](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Handling)
-    * [Selection Tracking](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Handling#selection-tracking)
-    * [Command Splitting](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Handling#command-splitting)
-    * [Aliases](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Handling#aliases)
-    * [Macros](https://github.com/InsomniaArray/Yet-Another-RolePlay/wiki/Command-Handling#macros)
+* [[Command Handling|Command Handling]]
+    * [[Selection Tracking|Command Handling#selection-tracking]]
+    * [[Command Splitting|Command Handling#command-splitting]]
+    * [[Aliases|Command Handling#aliases]]
+    * [[Macros|Command Handling#macros]]
