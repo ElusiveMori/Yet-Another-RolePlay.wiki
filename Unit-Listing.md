@@ -356,6 +356,129 @@ For usage with the `spawn` command. Examples:
 * `nfel` -- Fel Stalker
 * `ninf` -- Infernal
 * `ncmw` -- Corrupted Moon Well
+* `nqb4` -- Berserk Quilbeast
+* `ncg3` -- Clockwerk Goblin
+* `ncg1` -- Clockwerk Goblin
+* `ncgb` -- Clockwerk Goblin
+* `ncg2` -- Clockwerk Goblin
+* `ndr2` -- Dark Minion
+* `nqb2` -- Dire Quilbeast
+* `ndr3` -- Greater Dark Minion
+* `nwe1` -- Hawk
+* `zshv` -- Kobold Shoveler
+* `nlv1` -- Lava Spawn
+* `nlv3` -- Lava Spawn
+* `nlv2` -- Lava Spawn
+* `ndr1` -- Lesser Dark Minion
+* `ngza` -- Misha
+* `ngzc` -- Misha
+* `ngz4` -- Misha
+* `ngzd` -- Misha
+* `nfac` -- Pocket Factory
+* `nfa2` -- Pocket Factory
+* `nfa1` -- Pocket Factory
+* `nqb1` -- Quilbeast
+* `nqb3` -- Raging Quilbeast
+* `nwe3` -- Spirit Hawk
+* `nwe2` -- Thunder Hawk
+* `ntor` -- Tornado
+
+### Neutral Buildings
+
+* `ndrk` -- Black Dragon Roost
+* `ndru` -- Blue Dragon Roost
+* `ndrz` -- Bronze Dragon Roost
+* `ncnt` -- Centaur Tent
+* `nct2` -- Centaur Tent
+* `nct1` -- Centaur Tent
+* `ndh1` -- Draenei Hut
+* `ndh0` -- Draenei Hut
+* `nfh0` -- Forest Troll Hut
+* `nfh1` -- Forest Troll Hut
+* `nfoh` -- Fountain of Health
+* `nmoo` -- Fountain of Mana
+* `nfr2` -- Furbolg Hut
+* `nfr1` -- Furbolg Hut
+* `ngnh` -- Gnoll Hut
+* `ngt2` -- Gnoll Hut
+* `ngad` -- Goblin Laboratory
+* `ngme` -- Goblin Merchant
+* `nshp` -- Goblin Shipyard
+* `ngol` -- Gold Mine
+* `ndrg` -- Green Dragon Roost
+* `nhns` -- Harpy Nest
+* `nth1` -- Ice Troll Hut
+* `nth0` -- Ice Troll Hut
+* `nmrk` -- Marketplace
+* `nmer` -- Mercenary Camp
+* `nmrf` -- Mercenary Camp
+* `nmr6` -- Mercenary Camp
+* `nmrc` -- Mercenary Camp
+* `nmrd` -- Mercenary Camp
+* `nmr3` -- Mercenary Camp
+* `nmrb` -- Mercenary Camp
+* `nmr4` -- Mercenary Camp
+* `nmra` -- Mercenary Camp
+* `nmre` -- Mercenary Camp
+* `nmr8` -- Mercenary Camp
+* `nmr9` -- Mercenary Camp
+* `nmr2` -- Mercenary Camp
+* `nmr7` -- Mercenary Camp
+* `nmr5` -- Mercenary Camp
+* `nmr0` -- Mercenary Camp
+* `nmh1` -- Murloc Hut
+* `nmh0` -- Murloc Hut
+* `nnzg` -- Nerubian Ziggurat
+* `ndro` -- Nether Dragon Roost
+* `ndrr` -- Red Dragon Roost
+* `ntt2` -- Tauren Tent
+* `ntnt` -- Tauren Tent
+* `ntav` -- Tavern
+* `ntn2` -- Tent
+* `nten` -- Tent
+* `nwgt` -- Way Gate
+
+### Neutral Campaign Units
+
+* `zhyd` -- Hydralisk
+* `zmar` -- Marine
+* `zjug` -- Orc Juggernaught
+* `nbsp` -- Ship
+* `zcso` -- Space Fel Orc
+* `zzrg` -- Zergling
+
+### Neutral Campaign Buildings
+
+* `ncp2` -- Circle of Power
+* `ncop` -- Circle of Power
+* `ncp3` -- Circle of Power
+* `ncbe` -- City Building
+* `ncbc` -- City Building
+* `ncbd` -- City Building
+* `ncbf` -- City Building
+* `ncba` -- City Building
+* `ncbb` -- City Building
+* `ncb3` -- City Building
+* `ncb4` -- City Building
+* `ncb6` -- City Building
+* `ncb0` -- City Building
+* `ncb9` -- City Building
+* `ncb7` -- City Building
+* `ncb5` -- City Building
+* `ncb1` -- City Building
+* `ncb2` -- City Building
+* `ncb8` -- City Building
+* `ndke` -- Dimensional Gate
+* `ndkw` -- Dimensional Gate
+* `ndh3` -- Draenei Barracks
+* `ndh2` -- Draenei Haven
+* `nico` -- Icecrown Obelisk
+* `nbsw` -- Resurrection Stone
+* `nbse` -- Resurrection Stone
+* `nzin` -- Zone Indicator
+* `npgr` -- Power Generator
+* `nwc1` -- Wyvern Cage
+* `nwc2` -- Wyvern Cage
 
 ### Human Units
 
@@ -679,135 +802,6 @@ For usage with the `spawn` command. Examples:
 * `nbfl` -- Fountain of Blood
 * `oshy` -- Orc Shipyard
 * `npgf` -- Pig Farm
-
-### Neutral Campaign Buildings
-
-* `npgr` -- Power Generator
-* `nwc1` -- Wyvern Cage
-* `nwc2` -- Wyvern Cage
-
-### Neutral Units
-
-* `nqb4` -- Berserk Quilbeast
-* `ncg3` -- Clockwerk Goblin
-* `ncg1` -- Clockwerk Goblin
-* `ncgb` -- Clockwerk Goblin
-* `ncg2` -- Clockwerk Goblin
-* `ndr2` -- Dark Minion
-* `nqb2` -- Dire Quilbeast
-* `ndr3` -- Greater Dark Minion
-* `nwe1` -- Hawk
-* `zshv` -- Kobold Shoveler
-* `nlv1` -- Lava Spawn
-* `nlv3` -- Lava Spawn
-* `nlv2` -- Lava Spawn
-* `ndr1` -- Lesser Dark Minion
-* `ngza` -- Misha
-* `ngzc` -- Misha
-* `ngz4` -- Misha
-* `ngzd` -- Misha
-* `nfac` -- Pocket Factory
-* `nfa2` -- Pocket Factory
-* `nfa1` -- Pocket Factory
-* `nqb1` -- Quilbeast
-* `nqb3` -- Raging Quilbeast
-* `nwe3` -- Spirit Hawk
-* `nwe2` -- Thunder Hawk
-* `ntor` -- Tornado
-
-### Neutral Buildings
-
-* `ndrk` -- Black Dragon Roost
-* `ndru` -- Blue Dragon Roost
-* `ndrz` -- Bronze Dragon Roost
-* `ncnt` -- Centaur Tent
-* `nct2` -- Centaur Tent
-* `nct1` -- Centaur Tent
-* `ndh1` -- Draenei Hut
-* `ndh0` -- Draenei Hut
-* `nfh0` -- Forest Troll Hut
-* `nfh1` -- Forest Troll Hut
-* `nfoh` -- Fountain of Health
-* `nmoo` -- Fountain of Mana
-* `nfr2` -- Furbolg Hut
-* `nfr1` -- Furbolg Hut
-* `ngnh` -- Gnoll Hut
-* `ngt2` -- Gnoll Hut
-* `ngad` -- Goblin Laboratory
-* `ngme` -- Goblin Merchant
-* `nshp` -- Goblin Shipyard
-* `ngol` -- Gold Mine
-* `ndrg` -- Green Dragon Roost
-* `nhns` -- Harpy Nest
-* `nth1` -- Ice Troll Hut
-* `nth0` -- Ice Troll Hut
-* `nmrk` -- Marketplace
-* `nmer` -- Mercenary Camp
-* `nmrf` -- Mercenary Camp
-* `nmr6` -- Mercenary Camp
-* `nmrc` -- Mercenary Camp
-* `nmrd` -- Mercenary Camp
-* `nmr3` -- Mercenary Camp
-* `nmrb` -- Mercenary Camp
-* `nmr4` -- Mercenary Camp
-* `nmra` -- Mercenary Camp
-* `nmre` -- Mercenary Camp
-* `nmr8` -- Mercenary Camp
-* `nmr9` -- Mercenary Camp
-* `nmr2` -- Mercenary Camp
-* `nmr7` -- Mercenary Camp
-* `nmr5` -- Mercenary Camp
-* `nmr0` -- Mercenary Camp
-* `nmh1` -- Murloc Hut
-* `nmh0` -- Murloc Hut
-* `nnzg` -- Nerubian Ziggurat
-* `ndro` -- Nether Dragon Roost
-* `ndrr` -- Red Dragon Roost
-* `ntt2` -- Tauren Tent
-* `ntnt` -- Tauren Tent
-* `ntav` -- Tavern
-* `ntn2` -- Tent
-* `nten` -- Tent
-* `nwgt` -- Way Gate
-
-### Neutral Campaign Units
-
-* `zhyd` -- Hydralisk
-* `zmar` -- Marine
-* `zjug` -- Orc Juggernaught
-* `nbsp` -- Ship
-* `zcso` -- Space Fel Orc
-* `zzrg` -- Zergling
-
-### Neutral Campaign Buildings
-
-* `ncp2` -- Circle of Power
-* `ncop` -- Circle of Power
-* `ncp3` -- Circle of Power
-* `ncbe` -- City Building
-* `ncbc` -- City Building
-* `ncbd` -- City Building
-* `ncbf` -- City Building
-* `ncba` -- City Building
-* `ncbb` -- City Building
-* `ncb3` -- City Building
-* `ncb4` -- City Building
-* `ncb6` -- City Building
-* `ncb0` -- City Building
-* `ncb9` -- City Building
-* `ncb7` -- City Building
-* `ncb5` -- City Building
-* `ncb1` -- City Building
-* `ncb2` -- City Building
-* `ncb8` -- City Building
-* `ndke` -- Dimensional Gate
-* `ndkw` -- Dimensional Gate
-* `ndh3` -- Draenei Barracks
-* `ndh2` -- Draenei Haven
-* `nico` -- Icecrown Obelisk
-* `nbsw` -- Resurrection Stone
-* `nbse` -- Resurrection Stone
-* `nzin` -- Zone Indicator
 
 ### Undead Units
 
