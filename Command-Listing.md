@@ -1,4 +1,3 @@
-# Command Listing
 Here you will find every command available in YARP, along with various supplmentary material related to the commands.
 
 Non-optional arguments are specified like this: `\<arg\>`
