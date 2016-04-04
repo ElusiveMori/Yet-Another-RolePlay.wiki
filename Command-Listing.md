@@ -27,7 +27,30 @@ When targeting another player in a command, these are the usable player color na
     * `aux color black`
     * `aux [color black | ability add Avul | give neutral]`
 
+## Chat and Log Commands
+
+* `log ooc` Displays the OOC log panel.
+* `log ic` Displays the IC log panel.
+* `log cmd` Displays the command log panel.
+* `log scroll <number>` Allows you to scroll backwards in the logs. Higher numbers mean further back in the logs.
+* `log hide` Hides the log panel.
+* `ooc` or `.` Sends a message to the OOC chat. If using the `.` syntax, you don't have to put a space after it when you type the command, i.e. these are equivalent:
+    * `ooc some message`
+    * `.some message`
+* `ic <name> <message>` Sends a message to the IC chat with the specified name. Examples:
+    * `ic [Officer] This is a message` This will show up in the chat as "[IC] Officer This is a message". Due to the way YARP parses commands, the square brackets will be consumed and will not show up in this example.
+    * `ic [[Officer]] This is a message` This will show up in the chat as "[IC] [Officer] This is a message". This is the proper way to use square brackets with this command.
+* `setname <symbols> <name>` Designates symbols as a "name", which allows you to use these symbols to speak in IC chat as the name you have set. Similiar to `setname` in SotDRP/RoTRP, but you have to put spaces inbetween arguments. Examples:
+    * `setname ) Someone`
+    * `)some text` This will show up in the chat as "[IC] Someone text".
+    * `setname #1 [Character #1]`
+    * `#1text` This will show up in the chat as "[IC] [Character #1] text".
+    * _note: internally, this command simply defines a macro: `macro <symbols> say [<name>]`_
+* `setunitname <name>` Sets the names of the units you have currently selected.
+* `say` or `;` Sends a message to the IC chat with the names of the units you have currently selected.
+
 ## Unit Commands
+
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
     * `remove me`
