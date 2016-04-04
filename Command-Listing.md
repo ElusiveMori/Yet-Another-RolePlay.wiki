@@ -10,6 +10,21 @@ When targeting another player in a command, these are the usable player color na
 
 `red, blue, cyan, teal, purple, yellow, orange, green, pink, gray, grey, light blue, lightblue, lb, dark green, darkgreen, dg, brown, black, neutral, passive, hostile`
 
+## General Commands
+
+* `alias <alias> <expansion>` --placeholder--
+* `macro <macro> <expansion>` --placeholder--
+* `unalias <alias>` --placeholder--
+* `unmacro <macro>` --placeholder--
+* `thread <stop/stopall>` --placeholder--
+* `repeat <times> <command>` Repeats the specified command a number of times. If you want to repeat multiple commands, you have to enclose them in square brackets. Examples:
+    * `repeat 10 movex 10` Runs `movex 10` 10 times.
+    * `repeat 10 [movex 10 | movey 10]` Runs `[movex 10 | movey 10]` 10 times.
+* `seq <times> <delay> <command>` Similiar to `repeat`, but it waits the specified number of seconds between each command. Examples:
+    * `seq 72 0.1 fd 5` Makes the unit spin 360 degrees over 7.2 seconds.
+    * `seq 72 0.1 [fd 5 | movex 5]` Makes the unit spin 360 degrees and slowly move to the right for 7.2 seconds.
+* `aux <command>` Sets the current auxiliary command. Used in conjunction with regions.
+
 ## Unit Commands
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
