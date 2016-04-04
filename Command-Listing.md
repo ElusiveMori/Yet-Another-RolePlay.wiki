@@ -23,7 +23,9 @@ When targeting another player in a command, these are the usable player color na
 * `seq <times> <delay> <command>` Similiar to `repeat`, but it waits the specified number of seconds between each command. Examples:
     * `seq 72 0.1 fd 5` Makes the unit spin 360 degrees over 7.2 seconds.
     * `seq 72 0.1 [fd 5 | movex 5]` Makes the unit spin 360 degrees and slowly move to the right for 7.2 seconds.
-* `aux <command>` Sets the current auxiliary command. Used in conjunction with regions.
+* `aux <command>` Sets the current auxiliary command. Used in conjunction with regions. If you want to specify multiple commands, you have to enclose them in square brackets. Examples:
+    * `aux color black`
+    * `aux [color black | ability add Avul | give neutral]`
 
 ## Unit Commands
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
