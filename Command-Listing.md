@@ -2,7 +2,7 @@ Here you will find every command available in YARP, along with various supplment
 
 Non-optional arguments are specified like this: `<arg>`
 
-Optional arguments are specified like this: `[arg]`
+Optional arguments are specified like this: `(arg)`
 
 ## Player Color Options
 
@@ -76,12 +76,12 @@ When targeting another player in a command, these are the usable player color na
 * `posy <number>` Changes the Y coordinate of the units in your selection.
 * `pos <x> <y>` Changes both the X and Y coordinates of the units in your selection. Example:
     * `pos 0 0` This will move the units in your selection to the center of the map, regardless of where they are.
-* `tint [r] [g] [b] [t]` Changes the coloring of the units in your selection to the specified RGBT values. Any omitted values will default to 0. 
+* `tint (r) (g) (b) (t)` Changes the coloring of the units in your selection to the specified RGBT values. Any omitted values will default to 0. 
 * `color <color>` Changes the player color of the units in your selection to the specified player color value.
 * `aspeed <number>` Changes the animation speed of the units in your selection to the specified value. Default value is 100. Accepts negative values.
 * `buff` Purges buffs off of the units in your selection.
 * `cd` Resets the cooldowns on the units in your selection.
-* `play <animation name> [repeat times]` Plays an animation on the units in your selection. If `[repeat times]` is specified, the animation will be repeated this many times. If the animation consists of several words, you have to enclose it in square brackets. Examples:
+* `play <animation name> (repeat times)` Plays an animation on the units in your selection. If `[repeat times]` is specified, the animation will be repeated this many times. If the animation consists of several words, you have to enclose it in square brackets. Examples:
     * `play attack` Plays the attack animation of the unit once.
     * `play attack 1000` Plays the attack animation of the unit 1000 times.
     * `play [stand alternate]` Plays the stand alternate animation of the unit once.
