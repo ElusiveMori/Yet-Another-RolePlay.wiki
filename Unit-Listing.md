@@ -926,7 +926,7 @@ For usage with the `spawn` command. Examples:
 * `Nklj` -- Warlock
 
 ### Undead Campaign Buildings
-[[\<\- back|Unit Listing#table-of-contents]]
+[[back to header|Unit Listing#table-of-contents]]
 
 * `nbsm` -- Book of Summoning Pedestal
 * `ndmg` -- Demon Gate
