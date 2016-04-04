@@ -31,8 +31,7 @@ For usage with the `spawn` command. Examples:
 ## Units
 
 ### Neutral Units
-
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nvk2` -- Child
 * `nvlk` -- Child
@@ -409,7 +408,7 @@ For usage with the `spawn` command. Examples:
 * `ntor` -- Tornado
 
 ### Neutral Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `ndrk` -- Black Dragon Roost
 * `ndru` -- Blue Dragon Roost
@@ -465,7 +464,7 @@ For usage with the `spawn` command. Examples:
 * `nwgt` -- Way Gate
 
 ### Neutral Campaign Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `zhyd` -- Hydralisk
 * `zmar` -- Marine
@@ -475,7 +474,7 @@ For usage with the `spawn` command. Examples:
 * `zzrg` -- Zergling
 
 ### Neutral Campaign Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `ncp2` -- Circle of Power
 * `ncop` -- Circle of Power
@@ -509,7 +508,7 @@ For usage with the `spawn` command. Examples:
 * `nwc2` -- Wyvern Cage
 
 ### Human Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `hdhw` -- Dragonhawk Rider
 * `hgyr` -- Flying Machine
@@ -536,7 +535,7 @@ For usage with the `spawn` command. Examples:
 * `Hpal` -- Paladin
 
 ### Human Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `halt` -- Altar of Kings
 * `hars` -- Arcane Sanctum
@@ -556,7 +555,7 @@ For usage with the `spawn` command. Examples:
 * `harm` -- Workshop
 
 ### Human Campaign Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nhea` -- Archer
 * `nbee` -- Blood Elf Engineer
@@ -599,7 +598,7 @@ For usage with the `spawn` command. Examples:
 * `Hvwd` -- Ranger
 
 ### Human Campaign Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nbt2` -- Advanced Boulder Tower
 * `ndt2` -- Advanced Cold Tower
@@ -633,7 +632,7 @@ For usage with the `spawn` command. Examples:
 * `negm` -- Sky-Fury Tower
 
 ### Naga Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nwgs` -- Couatl
 * `nhyc` -- Dragon Turtle
@@ -648,7 +647,7 @@ For usage with the `spawn` command. Examples:
 * `Hvsh` -- Naga Sea Witch
 
 ### Naga Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nnad` -- Altar of the Depths
 * `nnfm` -- Coral Bed
@@ -658,7 +657,7 @@ For usage with the `spawn` command. Examples:
 * `nntg` -- Tidal Guardian
 
 ### Night Elf Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `earc` -- Archer
 * `espv` -- Avatar of Vengeance
@@ -687,7 +686,7 @@ For usage with the `spawn` command. Examples:
 * `Ewar` -- Warden
 
 ### Night Elf Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `eate` -- Altar of Elders
 * `etrp` -- Ancient Protector
@@ -703,7 +702,7 @@ For usage with the `spawn` command. Examples:
 * `etol` -- Tree of Life
 
 ### Night Elf Campaign Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `ensh` -- Naisha
 * `ebsh` -- Night Elf Battleship
@@ -729,7 +728,7 @@ For usage with the `spawn` command. Examples:
 * `Ewrd` -- Warden
 
 ### Night Elf Campaign Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nbwd` -- Barrow Den
 * `ncap` -- Corrupted Ancient Protector
@@ -751,7 +750,7 @@ For usage with the `spawn` command. Examples:
 * `eshy` -- Night Elf Shipyard
 
 ### Orc Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `ocat` -- Demolisher
 * `osw2` -- Dire Wolf
@@ -784,7 +783,7 @@ For usage with the `spawn` command. Examples:
 * `Otch` -- Tauren Chieftain
 
 ### Orc Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `oalt` -- Altar of Storms
 * `obar` -- Barracks
@@ -800,7 +799,7 @@ For usage with the `spawn` command. Examples:
 * `owtw` -- Watch Tower
 
 ### Orc Campaign Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `negz` -- Engineer Gazlowe
 * `nchg` -- Fel Orc Grunt
@@ -836,7 +835,7 @@ For usage with the `spawn` command. Examples:
 * `Ogld` -- Warlock
 
 ### Orc Campaign Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `ndfl` -- Defiled Fountain of Life
 * `ndrb` -- Dragon Roost
@@ -846,7 +845,7 @@ For usage with the `spawn` command. Examples:
 * `npgf` -- Pig Farm
 
 ### Undead Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `uabo` -- Abomination
 * `uaco` -- Acolyte
@@ -877,7 +876,7 @@ For usage with the `spawn` command. Examples:
 * `Ulic` -- Lich
 
 ### Undead Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `uaod` -- Altar of Darkness
 * `unp2` -- Black Citadel
@@ -897,7 +896,7 @@ For usage with the `spawn` command. Examples:
 * `uabc` -- Abomination
 
 ### Undead Campaign Units
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nzlc` -- Lich King
 * `ubdd` -- Sapphiron
@@ -927,7 +926,7 @@ For usage with the `spawn` command. Examples:
 * `Nklj` -- Warlock
 
 ### Undead Campaign Buildings
-[[<- back|Unit Listing#table-of-contents]]
+[[\<- back|Unit Listing#table-of-contents]]
 
 * `nbsm` -- Book of Summoning Pedestal
 * `ndmg` -- Demon Gate
