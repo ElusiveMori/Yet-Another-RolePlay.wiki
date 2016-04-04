@@ -26,6 +26,16 @@ When targeting another player in a command, these are the usable player color na
 * `aux <command>` Sets the current auxiliary command. Used in conjunction with regions. If you want to specify multiple commands, you have to enclose them in square brackets. Examples:
     * `aux color black`
     * `aux [color black | ability add Avul | give neutral]`
+* `height <number>` Changes the magnitude of the heighting utilities found in the Spawner.
+* `removedeforms (who)` If the argument is omitted, then removes all heighting deformations that you created. If you are an admin, then you can use this command to remove the heighting deformations created by someone else.
+* `terrain <tile ID>` Changes the current tile brush.
+* `cam dist <number>` Changes the camera zoom.
+* `cam fov <number>` Changes the camera field of view.
+* `cam roll <number>` Changes the camera roll.
+* `cam aoa <number>` Changes the camera angle of attack.
+* `cam rot <number>` Changes the camera rotation.
+* `cam farz <number>` Changes the camera far z value.
+* `cam <param> reset` Resets the specified parameter to it's default value. Does not work with `dist` or `farz`.
 
 ## Chat and Log Commands
 
@@ -59,6 +69,12 @@ When targeting another player in a command, these are the usable player color na
 
 ## Unit Commands
 
+* `spawn (amount) <unit name or id>` Spawns an amount of units under your spawner. If you want to spawn a unit by it's integer id, then you have to prefix the id with an underscore. Examples:
+    * `spawn 01 peasant` RoTRP style.
+    * `spawn 1 peasant` 
+    * `spawn 24 peasant`
+    * `spawn peasant` Also works.
+    * `spawn _hpea` Spawning a unit by it's id (hpea for peasant).
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
     * `remove me`
