@@ -2,8 +2,8 @@
 * [[Command Listing|Command Listing]]
     * [[General|Command Listing#general-commands]]
     * [[Chat and Log|Command Listing#chat-and-log-commands]]
-    * [[Region|CommandListing#region-commands]]
-    * [[Unit|CommandListing#unit-commands]]
+    * [[Region|Command Listing#region-commands]]
+    * [[Unit|Command Listing#unit-commands]]
 * [[Tile Listing|Tile Listing]]
 * [[Unit Listing|Unit Listing]]
 
