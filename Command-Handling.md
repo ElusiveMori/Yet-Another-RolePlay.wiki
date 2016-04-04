@@ -10,7 +10,7 @@ YARP allows you to put several commands into a single chat message. The way to d
 
 * `ability add Avul | give neutral` This will make a unit invulnerable and then give it to neutral in a single chat message.
 
-When a command in YARP asks you to specify another command as it's argument, you can just as well specify several, but you have to put the several commands into square brackets. For example, the `repeat` command has the following syntax: `repeat <times> <command>`. If you only need to specify a single command, you can use `repeat 10 somecommand`, but if you want to specify several commands, you can use `repeat 10 [somecommand1 | somecommand2 | somecommand3].
+When a command in YARP asks you to specify another command as it's argument, you can just as well specify several, but you have to put the several commands into square brackets. For example, the `repeat` command has the following syntax: `repeat <times> <command>`. If you only need to specify a single command, you can use `repeat 10 somecommand`, but if you want to specify several commands, you can use `repeat 10 [somecommand1 | somecommand2 | somecommand3]`.
 
 ## Aliases
 
