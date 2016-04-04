@@ -11,7 +11,7 @@ When targeting another player in a command, these are the usable player color na
 `red, blue, cyan, teal, purple, yellow, orange, green, pink, gray, grey, light blue, lightblue, lb, dark green, darkgreen, dg, brown, black, neutral, passive, hostile`
 
 ## Unit Commands
-* `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all of someone's units. Examples:
+* `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
     * `remove me`
     * `remove teal`
