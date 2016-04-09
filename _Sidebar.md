@@ -1,4 +1,4 @@
-### Listings
+# Listings
 * [[Command Listing|Command Listing]]
     * [[General|Command Listing#general-commands]]
     * [[Chat and Log|Command Listing#chat-and-log-commands]]
@@ -8,7 +8,7 @@
 * [[Unit Listing|Unit Listing]]
 * [[Item Listing|Item Listing]]
 
-### Features
+# Features
 * [[Command Handling|Command Handling]]
     * [[Selection Tracking|Command Handling#selection-tracking]]
     * [[Command Splitting|Command Handling#command-splitting]]
