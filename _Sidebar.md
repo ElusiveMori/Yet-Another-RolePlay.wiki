@@ -7,6 +7,7 @@
 * [[Tile Listing|Tile Listing]]
 * [[Unit Listing|Unit Listing]]
 * [[Item Listing|Item Listing]]
+* [[Ability Listing|Ability Listing]]
 
 ### Features
 * [[Command Handling|Command Handling]]
