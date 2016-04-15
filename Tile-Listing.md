@@ -2,6 +2,8 @@ This page simply contains the list of all terrain tiles usable in YARP.
 
 Usage: `terrain <tile id>`, i.e. `terrain Ldrt`
 
+*Note: capitalization is important! `Ldrt` is not the same as `ldrt`!*
+
 ## Tiles
 
 * `Ldrt` -- Lordaeron Summer Dirt
