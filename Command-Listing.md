@@ -28,9 +28,15 @@ When targeting another player in a command, these are the usable player color na
 * `aux <command>` Sets the current auxiliary command. Used in conjunction with regions. If you want to specify multiple commands, you have to enclose them in square brackets. Examples:
     * `aux color black`
     * `aux [color black | ability add Avul | give neutral]`
+
+## Terrain Commands
+
 * `height <number>` Changes the magnitude of the heighting utilities found in the Spawner.
 * `removedeforms (who)` If the argument is omitted, then removes all heighting deformations that you created. If you are an admin, then you can use this command to remove the heighting deformations created by someone else.
 * `terrain <tile ID>` Changes the current tile brush.
+
+## Camera Commands
+
 * `cam dist <number>` Changes the camera zoom.
 * `cam fov <number>` Changes the camera field of view.
 * `cam roll <number>` Changes the camera roll.
