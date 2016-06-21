@@ -1,6 +1,8 @@
 ### Listings
 * [[Command Listing|Command Listing]]
     * [[General|Command Listing#general-commands]]
+    * [[Terrain|Command Listing#terrain-commands]]
+    * [[Camera|Command Listing#camera-commands]]
     * [[Chat and Log|Command Listing#chat-and-log-commands]]
     * [[Region|Command Listing#region-commands]]
     * [[Unit|Command Listing#unit-commands]]
