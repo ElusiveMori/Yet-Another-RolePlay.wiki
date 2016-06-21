@@ -12,11 +12,11 @@ When targeting another player in a command, these are the usable player color na
 
 ## General Commands
 
-* `alias <alias> <expansion>` --placeholder--
-* `macro <macro> <expansion>` --placeholder--
-* `unalias <alias>` --placeholder--
-* `unmacro <macro>` --placeholder--
-* `thread <stop/stopall>` --placeholder--
+* `alias <alias> <expansion>` Defines an alias with the given name and expansion. [[More...|Command Handling#aliases]]
+* `macro <macro> <expansion>` Defines a macro with the given name and expansion. [[More...|Command Handling#macros]]
+* `unalias <alias>` Removes an alias with the given name.
+* `unmacro <macro>` Removes a macro with the given name.
+* `thread stopall` Stops all currently running threads. [[More...|Command Handling#selection-tracking]]
 * `wait <number>` Waits a specified number of seconds before running the next command. Example:
     * `color black | wait 1 | give neutral` This will change a unit's color to black, wait a second, and then give it to neutral. This works even if you change your selection during the wait time, as it remembers your selection at the moment you use the command.
 * `repeat <times> <command>` Repeats the specified command a number of times. If you want to repeat multiple commands, you have to enclose them in square brackets. Examples:
