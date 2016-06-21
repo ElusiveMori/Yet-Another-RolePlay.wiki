@@ -115,6 +115,7 @@ When targeting another player in a command, these are the usable player color na
 * `flyd <number>` Adjusts the fly height of the units in your selection by the specified value. Similiar to `sized` and `fd`.
 * `path <on/off>` Enables or disables pathing for units in your selection.
 * `step <command>` --placeholder--
+* `global <target> <command>` Runs a command on all units of the targeted player, provided you have access to the player's units. Accepts "me" as an argument.
 * `life <number>` Changes the HP of the units in your selection to the specified value.
 * `mana <number>` Changes the MP of the units in your selection to the specified value.
 * `ability <add/remove> <ability ID>` Adds or removes the ability with the specified ID from the units in your selection. Example:
