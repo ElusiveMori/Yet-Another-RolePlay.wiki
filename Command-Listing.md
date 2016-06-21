@@ -66,6 +66,7 @@ When targeting another player in a command, these are the usable player color na
     * _note: internally, this command simply defines a macro: `macro <symbols> say [<name>]`_
 * `setunitname <name>` Sets the names of the units you have currently selected.
 * `say` or `;` Sends a message to the IC chat with the names of the units you have currently selected.
+* `clear` Clears all game messages on the screen (including IC/OOC chat).
 
 ## Region Commands
 
@@ -83,6 +84,7 @@ When targeting another player in a command, these are the usable player color na
     * `spawn 24 peasant`
     * `spawn peasant` Also works.
     * `spawn _hpea` Spawning a unit by it's id (hpea for peasant).
+* `clone` Clones all the units in your selection and spawns them under your spawner. Copies facing, size, color, tint, life, mana, speed, anim speed, fly height. Doesn't copy abilities.
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
     * `remove me`
