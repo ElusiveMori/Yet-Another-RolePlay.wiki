@@ -1,4 +1,4 @@
-Here you will find every command available in YARP, along with various supplmentary material related to the commands.
+Here you will find every command available in YARP, along with various supplementary material related to the commands.
 
 Non-optional arguments are specified like this: `<arg>`
 
@@ -25,9 +25,6 @@ When targeting another player in a command, these are the usable player color na
 * `seq <times> <delay> <command>` Similiar to `repeat`, but it waits the specified number of seconds between each command. Examples:
     * `seq 72 0.1 fd 5` Makes the unit spin 360 degrees over 7.2 seconds.
     * `seq 72 0.1 [fd 5 | movex 5]` Makes the unit spin 360 degrees and slowly move to the right for 7.2 seconds.
-* `aux <command>` Sets the current auxiliary command. Used in conjunction with regions. If you want to specify multiple commands, you have to enclose them in square brackets. Examples:
-    * `aux color black`
-    * `aux [color black | ability add Avul | give neutral]`
 
 ## Terrain Commands
 
@@ -67,6 +64,9 @@ When targeting another player in a command, these are the usable player color na
 * `setunitname <name>` Sets the names of the units you have currently selected.
 * `say` or `;` Sends a message to the IC chat with the names of the units you have currently selected.
 * `clear` Clears all game messages on the screen (including IC/OOC chat).
+* `roll` Rolls a number between 1 and 20.
+* `roll <max>` Rolls a number between 1 and `max`.
+* `roll <min> <max>` Rolls a number between `min` and `max`.
 
 ## Region Commands
 
@@ -75,6 +75,7 @@ When targeting another player in a command, these are the usable player color na
 * `fog <start> <end> <r> <g> <b>` Changes the fog settings of the selected region.
 * `lighting <lighting value>` Changes the lighting settings of the selected region.
 * `weather <weather value>` Changes the weather settings of the selected region. Only one weather setting is allowed per region.
+* `run <command>` Runs the specified command on all units in the selected region.
 
 ## Unit Commands
 
@@ -129,3 +130,6 @@ When targeting another player in a command, these are the usable player color na
 * `ability <add/remove> <ability ID>` Adds or removes the ability with the specified ID from the units in your selection. Example:
     * `ability add Avul` Adds invulnerability to the units.
     * `ability remove Avul` Removes invulnerability from the units.
+* `grun <command>` Runs a specified command on a unit 'group'.
+* `autocmd <command>` Runs a specified command on each newly created unit.
+* `autogroup <number>` Changes the group number assigned to newly created units. 
