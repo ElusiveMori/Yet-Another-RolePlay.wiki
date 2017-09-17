@@ -21,6 +21,10 @@ When targeting another player in a command, these are the usable player color na
     * `color black | wait 1 | give neutral` This will change a unit's color to black, wait a second, and then give it to neutral. This works even if you change your selection during the wait time, as it remembers your selection at the moment you use the command.
 * `repeat <times> <command>` [[Explanation here...|Repeating Commands]]
 * `seq <times> <delay> <command>` [[Explanation here...|Repeating Commands]]
+* `ally/unally/vision/unvision <target>` Self explanatory.
+* `time <value>` Sets the time to the specified value. Accepted values: `noon`, `day`, `evening`, `dusk`, `morning`, `dawn`, `midnight`, `night`. Also accepts a 0-24 value for more precise timing.
+* `time <lock/unlock>` Locks/unlocks the time.
+
 
 ## Terrain Commands
 
