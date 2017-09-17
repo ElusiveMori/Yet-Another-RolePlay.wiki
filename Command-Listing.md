@@ -19,12 +19,8 @@ When targeting another player in a command, these are the usable player color na
 * `thread stopall` Prevents all currently waiting commands from executing further. [[More...|Command Handling#selection-tracking]]
 * `wait <number>` Waits a specified number of seconds before running the next command. Example:
     * `color black | wait 1 | give neutral` This will change a unit's color to black, wait a second, and then give it to neutral. This works even if you change your selection during the wait time, as it remembers your selection at the moment you use the command.
-* `repeat <times> <command>` Repeats the specified command a number of times. If you want to repeat multiple commands, you have to enclose them in square brackets. Examples:
-    * `repeat 10 movex 10` Runs `movex 10` 10 times.
-    * `repeat 10 [movex 10 | movey 10]` Runs `[movex 10 | movey 10]` 10 times.
-* `seq <times> <delay> <command>` Similiar to `repeat`, but it waits the specified number of seconds between each command. Examples:
-    * `seq 72 0.1 fd 5` Makes the unit spin 360 degrees over 7.2 seconds.
-    * `seq 72 0.1 [fd 5 | movex 5]` Makes the unit spin 360 degrees and slowly move to the right for 7.2 seconds.
+* `repeat <times> <command>` [[Explanation here...|Repeating Commands]]
+* `seq <times> <delay> <command>` [[Explanation here...|Repeating Commands]]
 
 ## Terrain Commands
 
@@ -123,7 +119,7 @@ When targeting another player in a command, these are the usable player color na
 * `fly <number>` Changes the fly height of the units in your selection to the specified value.
 * `flyd <number>` Adjusts the fly height of the units in your selection by the specified value. Similiar to `sized` and `fd`.
 * `path <on/off>` Enables or disables pathing for units in your selection.
-* `step <command>` --placeholder--
+* `step <command>` [[Explanation here...|Repeating Commands]]
 * `global <target> <command>` Runs a command on all units of the targeted player, provided you have access to the player's units. Accepts "me" as an argument.
 * `life <number>` Changes the HP of the units in your selection to the specified value.
 * `mana <number>` Changes the MP of the units in your selection to the specified value.
@@ -133,4 +129,4 @@ When targeting another player in a command, these are the usable player color na
 * `grun <command>` Runs a specified command on a unit 'group'. [[More...|Unit Group System]]
 * `group <number>` Changes a unit's 'group' number. [[More...|Unit Group System]]
 * `autogroup <number>` Changes the group number assigned to newly created units.  [[More...|Unit Group System]]
-* `autocmd <command>` Runs a specified command on each newly created unit. 
+* `autocmd <command>` Runs a specified command on each newly created unit.
