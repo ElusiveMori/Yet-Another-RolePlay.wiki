@@ -18,3 +18,4 @@
     * [[Aliases|Command Handling#aliases]]
     * [[Macros|Command Handling#macros]]
 * [[Group System|Unit Group System]]
+* [[Repeating Commands|Repeating Commands]]
