@@ -8,7 +8,7 @@ Each unit/building you create is assigned a 'group number', which is 1 by defaul
 For example:
 * `grun 1 kill` - Will kill all units in Group 1.
 * `grun 10 tint 50 50 50` - Retint all units in Group 10.
-* `grun 5 [color green | give neutral]` - Recolor all units in Group 10 and give them to neutral.
+* `grun 5 [color green | give neutral]` - Recolor all units in Group 5 and give them to neutral.
 
 To change a unit's group, you use the `group` command.
 * `group <group id>`
