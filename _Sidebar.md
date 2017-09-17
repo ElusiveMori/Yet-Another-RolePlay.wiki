@@ -11,7 +11,7 @@
 * [[Item Listing|Item Listing]]
 * [[Ability Listing|Ability Listing]]
 
-### Features
+### Advanced Topics
 * [[Command Handling|Command Handling]]
     * [[Selection Tracking|Command Handling#selection-tracking]]
     * [[Command Splitting|Command Handling#command-splitting]]
