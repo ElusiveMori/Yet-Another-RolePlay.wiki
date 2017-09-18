@@ -57,7 +57,7 @@ There are many other commands, too. Check the command listing on the right for a
 YARP allows you to change the terrain of the map using Terraining abilities found in your Spawner. In order to use them, select your spawner, and click on the "Terrain Tools" ability - which will show you even more abilities.  
 
 First, find a tile to sample, and use the "Sample Tile" ability on it.  
-When you have done that, you can use 'draw' with that tile on the map using the other abilities!  
+When you have done that, you can 'draw' with that tile on the map using the other abilities!  
 
 ![](https://i.imgur.com/Gl5wbTp.png)
 
