@@ -4,14 +4,14 @@ Hi! This is a tutorial meant for newcomers to the map, those who are unfamiliar 
 This tutorial will help you get acquianted with the basic commands and mechanics of the map.
 
 Almost everything in YARP is done through chat commands. They are typed without any prefixes, straight into the chat.  
-Example commands will be shown like this, meaning you have to type them like that into the chat:  
+Example commands will be shown like this, meaning you have to type them like that into the chat:
 * `type me`
 
 ### OOC Chat
 
 Since you will be typing a lot of commands, it is customary to switch your chat to Observers. You can do that by pressing F12 and selecting the appropriate option in the window.  
 But now people can't see you talk! That's easy to fix, just talk in OOC.  
-In order to talk in OOC (Out of Character) chat, use the dot prefix, like this:  
+In order to talk in OOC (Out of Character) chat, use the dot prefix, like this:
 * `.hi!`
 * `.I'm talking in OOC now.`
 
@@ -20,13 +20,13 @@ In order to talk in OOC (Out of Character) chat, use the dot prefix, like this:
 ### Spawner, Builders and Unit Shops
 
 One of the most important units in the game is your Spawner. It shows up as a worker, and it has various useful abilities. All spawned units will appear under it.  
-To spawn units, you can use the shops found in one of the corners of the map.  
+To spawn units, you can use the shops found in one of the corners of the map.
 
 ![](https://i.imgur.com/Xh2kBwk.jpg)
 
 There, you can also find various doodad/structure builders that allow you to build decorations.  
 
-Alternatively, you can spawn units using the `spawn` command:  
+Alternatively, you can spawn units using the `spawn` command:
 * `spawn peasant` - will spawn a peasant
 * `spawn 12 peasant` - will spawn 12 peasants
 * `spawn 6 bandit` - will spawn 6 bandits
@@ -38,7 +38,7 @@ Some commands can be used on a selected unit. For example, to get rid of a unit,
 `remove`
 
 Alternatively, you can `kill` it, or `explode` it. Commands work on multiple units at once, too.  
-Some commands allow you to change some of the unit's properties. Try these, for example:  
+Some commands allow you to change some of the unit's properties. Try these, for example:
 * `size 150` - will make the unit bigger
 * `fa 45` - will make the unit face a 45 degree angle
 * `fd 45` - will make the unit rotate by 45 degrees relative to current facing
