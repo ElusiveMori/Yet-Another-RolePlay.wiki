@@ -15,14 +15,14 @@ In order to talk in OOC (Out of Character) chat, use the dot prefix, like this:
 `.hi!`
 `.I'm talking in OOC now.`
 
-https://i.imgur.com/COkvx2x.png
+![](https://i.imgur.com/COkvx2x.png)
 
 ### Spawner, Builders and Unit Shops
 
 One of the most important units in the game is your Spawner. It shows up as a worker, and it has various useful abilities. All spawned units will appear under it.
 To spawn units, you can use the shops found in one of the corners of the map.
 
-https://i.imgur.com/Xh2kBwk.jpg
+![](https://i.imgur.com/Xh2kBwk.jpg)
 
 There, you can also find various doodad/structure builders that allow you to build decorations.
 
@@ -48,7 +48,7 @@ Some commands allow you to change some of the unit's properties. Try these, for 
 `'Avul` - will make the unit invulnerable
 `@Avul` - will make a unit vulnerable again
 
-https://i.imgur.com/W9bgoJR.png
+![](https://i.imgur.com/W9bgoJR.png)
 
 There are many other commands, too. Check the command listing on the right for all available commands!
 
@@ -59,7 +59,7 @@ YARP allows you to change the terrain of the map using Terraining abilities foun
 First, find a tile to sample, and use the "Sample Tile" ability on it.
 When you have done that, you can use 'draw' with that tile on the map using the other abilities!
 
-https://i.imgur.com/Gl5wbTp.png
+![](https://i.imgur.com/Gl5wbTp.png)
 
 If a tile you want to use isn't present on the map, you can import it using the terrain command:
 `terrain Ldrt` - sets your 'brush' to Lordaeron Dirt.
