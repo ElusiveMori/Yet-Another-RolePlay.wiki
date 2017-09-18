@@ -1,3 +1,6 @@
+### Tutorials
+* [[Beginner|Beginner Tutorial]]
+
 ### Listings
 * [[Command Listing|Command Listing]]
     * [[General|Command Listing#general-commands]]
