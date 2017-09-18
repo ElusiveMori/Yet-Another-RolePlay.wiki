@@ -130,6 +130,7 @@ When targeting another player in a command, these are the usable player color na
 * `ability <add/remove> <ability ID>` Adds or removes the ability with the specified ID from the units in your selection. Example:
     * `ability add Avul` Adds invulnerability to the units.
     * `ability remove Avul` Removes invulnerability from the units.
+    * Also supports `'`-syntax and `aa`-syntax: `'Avul`, `aa Avul`
 * `grun <command>` Runs a specified command on a unit 'group'. [[More...|Unit Group System]]
 * `group <number>` Changes a unit's 'group' number. [[More...|Unit Group System]]
 * `autogroup <number>` Changes the group number assigned to newly created units.  [[More...|Unit Group System]]
