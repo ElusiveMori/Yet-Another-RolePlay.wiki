@@ -5,15 +5,15 @@ This tutorial will help you get acquianted with the basic commands and mechanics
 
 Almost everything in YARP is done through chat commands. They are typed without any prefixes, straight into the chat.
 Example commands will be shown like this, meaning you have to type them like that into the chat:
-`type me`
+* `type me`
 
 ### OOC Chat
 
 Since you will be typing a lot of commands, it is customary to switch your chat to Observers. You can do that by pressing F12 and selecting the appropriate option in the window.
 But now people can't see you talk! That's easy to fix, just talk in OOC.
 In order to talk in OOC (Out of Character) chat, use the dot prefix, like this:
-`.hi!`
-`.I'm talking in OOC now.`
+* `.hi!`
+* `.I'm talking in OOC now.`
 
 ![](https://i.imgur.com/COkvx2x.png)
 
@@ -27,9 +27,9 @@ To spawn units, you can use the shops found in one of the corners of the map.
 There, you can also find various doodad/structure builders that allow you to build decorations.
 
 Alternatively, you can spawn units using the `spawn` command:
-`spawn peasant` - will spawn a peasant
-`spawn 12 peasant` - will spawn 12 peasants
-`spawn 6 bandit` - will spawn 6 bandits
+* `spawn peasant` - will spawn a peasant
+* `spawn 12 peasant` - will spawn 12 peasants
+* `spawn 6 bandit` - will spawn 6 bandits
 ... and so on
 
 ### Unit Commands
@@ -39,14 +39,14 @@ Some commands can be used on a selected unit. For example, to get rid of a unit,
 
 Alternatively, you can `kill` it, or `explode` it. Commands work on multiple units at once, too.
 Some commands allow you to change some of the unit's properties. Try these, for example:
-`size 150` - will make the unit bigger
-`fa 45` - will make the unit face a 45 degree angle
-`fd 45` - will make the unit rotate by 45 degrees relative to current facing
-`tint 100 50 100` - will make the unit purple
-`fly 200` - will make the unit fly above the ground
-`color green` - will make the unit have a green player color
-`'Avul` - will make the unit invulnerable
-`@Avul` - will make a unit vulnerable again
+* `size 150` - will make the unit bigger
+* `fa 45` - will make the unit face a 45 degree angle
+* `fd 45` - will make the unit rotate by 45 degrees relative to current facing
+* `tint 100 50 100` - will make the unit purple
+* `fly 200` - will make the unit fly above the ground
+* `color green` - will make the unit have a green player color
+* `'Avul` - will make the unit invulnerable
+* `@Avul` - will make a unit vulnerable again
 
 ![](https://i.imgur.com/W9bgoJR.png)
 
@@ -62,13 +62,13 @@ When you have done that, you can use 'draw' with that tile on the map using the 
 ![](https://i.imgur.com/Gl5wbTp.png)
 
 If a tile you want to use isn't present on the map, you can import it using the terrain command:
-`terrain Ldrt` - sets your 'brush' to Lordaeron Dirt.
+* `terrain Ldrt` - sets your 'brush' to Lordaeron Dirt.
 For the full list of terrain tiles, check the [[Tile Listing]].
 
 ### Heighting
 
 You can also change the height of the terrain using the Height tools found in your Spawner. But first, you need to set the magnitude of the height operation like this:
-`height 50`
+* `height 50`
 
 Then, you can use the abilities to deform the terrain. If you want to undo it, use the "Remove Deforms" ability.
 
