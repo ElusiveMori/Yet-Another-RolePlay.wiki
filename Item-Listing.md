@@ -1,6 +1,6 @@
 This page simply contains the list of all items in WC3.
 
-##Items
+## Items
 
 * `ward` -- Warsong Battle Drums
 * `wcyc` -- Wand of the Wind
