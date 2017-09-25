@@ -45,6 +45,7 @@ But nevertheless, I would like to thank:
 * The small, but dedicated community of WC3 RP
 * Many different modders - for providing libraries at Hive that I've used in the map
 * Dozens of modellers from Hive, WC3C and XGM for their models; I'm sorry, there are just so many of you that I'd spend an eternity listing everyone, but you can check individual credits in the repository inside each model folder
+* Creators and terrainers of old SotDRP and RoTRP maps - for creating a baseline that I could improve upon and inspiring me to work on this project by making those maps
 * And many other people that helped me make this project a reality!
 
 Once again, I express immense words of gratitude to all these people and everyone else! Thanks!
