@@ -1,6 +1,6 @@
 ## Foreword
 
-I would like you to read this, but if you'd like to skip to the actual wiki, click here: [[Wiki|#wiki]]
+I would like you to read this, but if you'd like to skip to the actual wiki, just scroll below.
 
 YARP is a project made for the WC3 RP community, and I had no other intentions other than to give the people of this rather small, but dedicated community, a better map to build and roleplay on. Everything I have done is a direct result of my own and other people's frustrations with older maps, and I am trying to address as many of your suggestion as possible.
 
