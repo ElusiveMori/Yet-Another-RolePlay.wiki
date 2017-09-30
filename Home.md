@@ -20,8 +20,6 @@ https://github.com/SamuelMoriarty/Yet-Another-RolePlay/releases
 
 Welcome to the actually useful section of this wiki!
 
-The latest version of the map can be found here: [Releases](https://github.com/SamuelMoriarty/Yet-Another-RolePlay/releases)
-
 If you are new to the map, read the [[Beginner Tutorial]]!
 
 Here you will find information related to features and commands found in YARP, as well as various tutorials and in-depth explanations.
