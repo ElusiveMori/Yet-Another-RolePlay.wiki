@@ -85,51 +85,54 @@ When targeting another player in a command, these are the usable player color na
     * `spawn 24 peasant`
     * `spawn peasant` Also works.
     * `spawn _hpea` Spawning a unit by it's id (hpea for peasant).
-* `clone` Clones all the units in your selection and spawns them under your spawner. Copies facing, size, color, tint, life, mana, speed, anim speed, fly height. Doesn't copy abilities.
+* `clone (amount)` Clones units and spawns them under your spawner. Copies facing, size, color, tint, life, mana, speed, anim speed, fly height. Doesn't copy abilities.
+* `stack (amount)` Stacks units in-place. Same as clone, but doesn't spawn them under your spawner.
 * `remove [who]` If the `[who]` argument is omitted, then removes all units in your selection that you have access to. If the argument is the word `me`, then all your units removed. If you are the host or a promoted player, then you can also use a player color to remove all units owned by another player. Examples:
     * `remove`
     * `remove me`
     * `remove teal`
     * `remove neutral` _Note: if you try this as a non-admin, this will remove all neutral units spawned by you. If you try this is an admin, this will simply remove all neutral units._
-* `give <who>` Gives all units in your selection that you have access to to the specified player. The `<who>` argument should either be a player color, or the word `me`. This command can be used to reclaim neutral units, if they were spawned by you. Examples:
+* `give <who>` Gives units to the speicifed player. The `<who>` argument should either be a player color, or the word `me`. This command can be used to reclaim neutral units, if they were spawned by you. Examples:
     * `give me`
     * `give neutral`
     * `give red`
 * `givef <who>` An admin version of the `give` command, which allows you to forcefully take units away from other players.
-* `kill` Kills the units in your selection.
-* `explode` Explodes the units in your selection.
-* `size <number>` Resizes the units in your selection. Default size is 100.
-* `sized <number>` Modifies the size of the units in your selection relative to their current size. If a unit's size is 120, and you use `sized 20` on it, it's size will become 140. Accepts negative values.
-* `fa <number>` Changes the direction the units in your selection are facing. Accepts negative values.
-* `fd <number>` Changes the direction the units in your selection are facing relative to their current direction. If a unit's facing is 270 degrees, and you use `fd 45` on it, it's facing will become 315 degrees. Accepts negative values.
-* `fr` Changes the direction the units in your selection are facing to a random angle.
-* `movex <number>` Moves the units in your selection along the world X axis. Positive values move the units to the right, negative values move the units to the left.
-* `movey <number>` Moves the units in your selection along the world Y axis. Positive values move the units up, negative values move the units down.
-* `move <x> <y>` Moves the units in your selection along the X and Y axes at once.
-* `movea <angle> <number>` Moves the units in your selection in a certain direction, specified by `<angle>`, by `<number>` units.
-* `posx <number>` Changes the X coordinate of the units in your selection. Unlike `movex`, this doesn't move the units relative to their current position, but rather changes their absolute position on the map.
-* `posy <number>` Changes the Y coordinate of the units in your selection.
-* `pos <x> <y>` Changes both the X and Y coordinates of the units in your selection. Example:
-    * `pos 0 0` This will move the units in your selection to the center of the map, regardless of where they are.
-* `tint (r) (g) (b) (t)` Changes the coloring of the units in your selection to the specified RGBT values. Any omitted values will default to 0. 
-* `color <color>` Changes the player color of the units in your selection to the specified player color value.
-* `aspeed <number>` Changes the animation speed of the units in your selection to the specified value. Default value is 100. Accepts negative values.
-* `buff` Purges buffs off of the units in your selection.
-* `cd` Resets the cooldowns on the units in your selection.
-* `play <animation name> (repeat times)` Plays an animation on the units in your selection. If `[repeat times]` is specified, the animation will be repeated this many times. If the animation consists of several words, you have to enclose it in square brackets. Examples:
+* `kill` Kills units.
+* `explode` Explodes units.
+* `size <number>` Resizes units. Default size is 100.
+* `sized <number>` Modifies the size of units relative to their current size. If a unit's size is 120, and you use `sized 20` on it, it's size will become 140. Accepts negative values.
+* `fa <number>` Changes the facing of units. Accepts negative values.
+* `fd <number>` Changes the facing of units relative to their current facing. If a unit's facing is 270 degrees, and you use `fd 45` on it, it's facing will become 315 degrees. Accepts negative values.
+* `fr` Changes the facing of units to a random angle.
+* `fs` Changes the facing of units to face your spawner.
+* `movex <number>` Moves units the world X axis. Positive values move the units to the right, negative values move the units to the left.
+* `movey <number>` Moves units along the world Y axis. Positive values move the units up, negative values move the units down.
+* `move <x> <y>` Moves units along the X and Y axes at once.
+* `movea <angle> <number>` Moves units in a certain direction, specified by `<angle>`, by `<number>` units.
+* `posx <number>` Changes the X coordinate of units. Unlike `movex`, this doesn't move the units relative to their current position, but rather changes their absolute position on the map.
+* `posy <number>` Changes the Y coordinate of units.
+* `pos <x> <y>` Changes both the X and Y coordinates of units. Example:
+    * `pos 0 0` This will move units to the center of the map, regardless of where they are.
+* `tint (r) (g) (b) (t)` Changes the coloring of units to the specified RGBT values. Any omitted values will default to 0.
+* `tintd (r) (g) (b) (t)` Changes the coloring of units
+* `color <color>` Changes the player color of units to the specified player color value.
+* `aspeed <number>` Changes the animation speed of units to the specified value. Default value is 100. Accepts negative values.
+* `buff` Purges buffs off of units.
+* `cd` Resets the cooldowns on units.
+* `play <animation name> (repeat times)` Plays an animation on units. If `[repeat times]` is specified, the animation will be repeated this many times. If the animation consists of several words, you have to enclose it in square brackets. Examples:
     * `play attack` Plays the attack animation of the unit once.
     * `play attack 1000` Plays the attack animation of the unit 1000 times.
     * `play [stand alternate]` Plays the stand alternate animation of the unit once.
-* `fly <number>` Changes the fly height of the units in your selection to the specified value.
-* `flyd <number>` Adjusts the fly height of the units in your selection by the specified value. Similiar to `sized` and `fd`.
+* `fly <number>` Changes the fly height of units to the specified value.
+* `flyd <number>` Adjusts the fly height of units by the specified value. Similiar to `sized` and `fd`.
 * `path <on/off>` Enables or disables pathing for units in your selection.
 * `step <command>` [[Explanation here...|Repeating Commands]]
 * `global <target> <command>` Runs a command on all units of the targeted player, provided you have access to the player's units. Accepts "me" as an argument.
-* `life <number>` Changes the HP of the units in your selection to the specified value.
-* `mana <number>` Changes the MP of the units in your selection to the specified value.
+* `life <number>` Changes the HP of units to the specified value.
+* `mana <number>` Changes the MP of units to the specified value.
 * `ability <add/remove> <ability ID>` Adds or removes the ability with the specified ID from the units in your selection. Example:
-    * `ability add Avul` Adds invulnerability to the units.
-    * `ability remove Avul` Removes invulnerability from the units.
+    * `ability add Avul` Adds invulnerability to units.
+    * `ability remove Avul` Removes invulnerability from units.
     * Also supports `'`-syntax and `aa`-syntax: `'Avul`, `aa Avul`
 * `grun <command>` Runs a specified command on a unit 'group'. [[More...|Unit Group System]]
 * `group <number>` Changes a unit's 'group' number. [[More...|Unit Group System]]
