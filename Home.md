@@ -6,6 +6,11 @@ YARP is a project made for the WC3 RP community, and I had no other intentions o
 
 But, no man walks a path like this alone. This project would have been impossible without the help and support of my friends and lots of people from the community. Everyone who has given me feedback, expressed their words of gratitude or concern, everyone who has helped me find content for the map, given me advice or offered valuable suggestions is just as instrumental to the creation of YARP.
 
+## Contact
+
+You can get in touch with me (and a lot of other wonderful people) over at the Guilty Crown Gaming discord!
+https://discord.gg/Y876zFT
+
 ## Wiki
 
 Welcome to the actually useful section of this wiki!
