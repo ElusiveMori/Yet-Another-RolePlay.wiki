@@ -11,6 +11,11 @@ But, no man walks a path like this alone. This project would have been impossibl
 You can get in touch with me (and a lot of other wonderful people) over at the Guilty Crown Gaming discord!
 https://discord.gg/Y876zFT
 
+## Download
+
+The latest download can be found at the releases page here:
+https://github.com/SamuelMoriarty/Yet-Another-RolePlay/releases
+
 ## Wiki
 
 Welcome to the actually useful section of this wiki!
