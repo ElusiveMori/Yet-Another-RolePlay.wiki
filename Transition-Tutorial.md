@@ -1,6 +1,8 @@
 YARP takes a few liberties with it's command, changing up the syntax in many places.
 This page is meant to point out the differences between RoTRP and YARP.
 
+This list is not comprehensive, do drop me a message if I forgot something.
+
 ### The ' prefix
 The ' symbol has been removed from most commands, with the exception of it's usage in adding abilities.  
 For example:  
