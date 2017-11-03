@@ -10,8 +10,6 @@ But, no man walks a path like this alone. This project would have been impossibl
 
 The primary point of contact for the map is YARP Central - https://discord.gg/EDjuQSC
 
-For a big WC3 RP hub you can check out GCG - https://discord.gg/Y876zFT , but you won't find me there anymore.
-
 ## Download
 
 The latest download can be found at the releases page here:
