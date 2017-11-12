@@ -14,6 +14,7 @@
 * [[Unit Listing|Unit Listing]]
 * [[Item Listing|Item Listing]]
 * [[Ability Listing|Ability Listing]]
+* [[Misc Listing|Misc Listing]]
 
 ### Advanced Topics
 * [[Command Handling|Command Handling]]
