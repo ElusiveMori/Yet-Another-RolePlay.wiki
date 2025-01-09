@@ -37,7 +37,6 @@ But nevertheless, I would like to thank:
 * You - for taking (even if a small) interest in the map and checking it out
 * The Guilty Crown Gaming community and all it's members - for reigniting my inspiration to work on the map and helping me see it to completion
 * Spoiler Alert, a.k.a. AnticitizenOne - for being a great friend and an amazing roleplayer who reignited my interest in roleplay and supported me throughout all this time
-* Lizreu a.k.a. LadyLucy - also for being a great friend and helping me out during YARP's early stages of development
 * A certain ring of great friends and roleplayers that supported me, offered feedback and helped keep my interest in roleplay:
     * Ornan
     * BlueKarma
